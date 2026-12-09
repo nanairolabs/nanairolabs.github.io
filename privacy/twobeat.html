@@ -11,7 +11,7 @@
 <p class="back"><a href="./">&larr; プライバシーポリシー一覧</a></p>
 <h1>Twobeat プライバシーポリシー・利用規約</h1>
 <p class="pp-lede">「Twobeat」（以下「本アプリ」）は、夫婦・カップルのふたりだけで、合図・トーク・アルバム・記念日・音声通話を共有するアプリです。ふたりの大切な情報を扱うため、取り扱う情報と保存のルールを、以下のとおり説明します。</p>
-<p><em>最終更新日：2026年11月3日</em></p>
+<p><em>最終更新日：2026年12月9日</em></p>
 
 <h2>本アプリが取り扱う情報</h2>
 <table>
@@ -20,14 +20,15 @@
 </thead>
 <tbody>
 <tr><td>アカウント情報</td><td>本アプリが自動で発行する利用者ID、表示名。機種変更のためにGoogleアカウントを連携した場合は、そのメールアドレス</td><td>Google Firebase（日本・東京）</td></tr>
-<tr><td>ふたりの共有データ</td><td>トーク（文章・スタンプ）、合図、お誘い・ごめんねの返事、ありがとうカード、チケット、記念日、予定、やりたいことリスト、タイムカプセル、今日の1問の回答、気分</td><td>Google Firebase（日本・東京）</td></tr>
+<tr><td>ふたりの共有データ</td><td>トーク（文章・スタンプ）、合図、お誘い・ごめんねの返事、ありがとうカード、チケット、記念日、予定、やりたいことリスト、タイムカプセル、今日の1問の回答、気分、相互理解シートの回答、カレンダーの「ふたりの記録」（仲良しの日・女の子の日の印）</td><td>Google Firebase（日本・東京）</td></tr>
 <tr><td>アルバムの写真</td><td>あなたが追加した写真（本アプリで縮小した画像）と、その説明・フォルダ・「すき」</td><td>写真本体：Google Cloud Storage（<strong>米国</strong>）／説明など：Google Firebase（日本・東京）</td></tr>
 <tr><td>通知用の情報</td><td>パートナーからの通知を届けるための端末の宛先（FCMトークン）</td><td>Google Firebase（日本・東京）</td></tr>
 <tr><td>音声通話の接続情報</td><td>通話をつなぐための接続情報と通話の状態（声そのものは含みません）</td><td>Google Firebase（日本・東京）。7日後に自動で削除</td></tr>
-<tr><td>端末内だけの情報</td><td>ホームの背景写真の場所、パスコード（暗号化した値）</td><td>お使いの端末内のみ</td></tr>
+<tr><td>端末内だけの情報</td><td>ホームの背景写真の場所、パスコード（暗号化した値）、自分で作った合図、カレンダーの「わたしの日記」（端末のバックアップにも含めません。機種変更やアプリの削除で消えます）、スマホのカレンダーアプリの予定（表示のために読み取るだけで、送信・保存しません）</td><td>お使いの端末内のみ</td></tr>
 </tbody>
 </table>
 <p>共有データとアルバムは、<strong>ペアになったふたりだけ</strong>が読み書きできるよう、サーバー側の規則で制限しています。開発者がアプリの機能として内容を閲覧することはありません。</p>
+<p><strong>健康に関わる情報について：</strong>カレンダーの「女の子の日」の印は、月経周期に関わる健康情報です。ふたりのカレンダーに表示することと、次の予定日を端末の中で計算して表示することだけに使います。広告や分析には使わず、第三者に提供しません。印はいつでも外すことができ、外した日はふたりのカレンダーから消えます。本アプリは医療機器ではなく、予定日の表示は過去の記録からの目安です。避妊や健康の判断には使わないでください。</p>
 
 <h2>音声通話について</h2>
 <p>音声通話の声は、ふたりの端末どうしで直接やりとりし、サーバーに保存しません。通話をつなぐために、Googleの公開サーバー（STUN）に接続し、端末のネットワーク上の住所（IPアドレス等）を確認します。通信環境によっては、声を中継するサーバー（TURN）を経由する場合があります。その場合も声は暗号化され、保存されません。</p>
@@ -70,6 +71,7 @@
 <li><strong>通知（POST_NOTIFICATIONS）、全画面の着信表示（USE_FULL_SCREEN_INTENT）</strong>：パートナーからの合図・メッセージ・着信をお知らせするために使用します。</li>
 <li><strong>フォアグラウンドサービス（マイク）、画面ロック中の動作（WAKE_LOCK）</strong>：画面を消している間も通話を続けるために使用します。</li>
 <li><strong>写真の選択</strong>：アルバムに追加する写真を、Androidの写真選択画面であなたが選んだものだけ読み込みます。端末の写真全体へのアクセス権限は求めません。</li>
+<li><strong>カレンダーの読み取り（READ_CALENDAR）</strong>：「スマホのカレンダーの予定も出す」をオンにしたときだけ、端末のカレンダーアプリの予定を読み取り、本アプリのカレンダーに重ねて表示します。予定の内容を送信・保存することはありません。予定をスマホのカレンダーに入れる操作は、カレンダーアプリの追加画面を開くだけで、この権限は使いません。</li>
 <li><strong>インターネット通信（INTERNET）</strong>：ふたりのデータのやりとりと広告の表示に使用します。</li>
 </ul>
 
@@ -109,6 +111,7 @@
 <h2>Privacy Policy &amp; Terms (English Summary)</h2>
 <p>Twobeat lets a couple share signals, chat, a photo album, anniversaries and voice calls between just the two of them. Account data and shared content are stored in Google Firebase (Tokyo, Japan); album photo files are stored in Google Cloud Storage in the <strong>United States</strong>. Only the two members of a pair can read or write their shared data. Voice calls are peer-to-peer and are never recorded or stored; a public Google STUN server (and, when needed, an encrypted relay) is used to connect calls.</p>
 <p><strong>Retention:</strong> each pair can store up to 1,000 photos for free. If neither member opens the app for <strong>2 years</strong>, the pair&#8217;s album photos are deleted; both members are notified <strong>30 days</strong> in advance, and opening the app cancels the deletion. When a pair is dissolved, all shared data and photos are deleted after 30 days. Deleted items are kept as small deletion markers for up to 180 days before being purged (photo files are deleted immediately). Call connection data is deleted after 7 days.</p>
+<p><strong>Calendar &amp; health data:</strong> the shared calendar can hold &quot;close day&quot; and &quot;period&quot; marks, stored in Firebase (Tokyo) and visible only to the pair. Period marks are health-related data; they are used only to show the marks and to estimate the next period on the device, are never used for ads or analytics, and are never shared with third parties. Predictions are estimates, not medical advice. The personal diary stays only on your device and is excluded from backups. If you turn on &quot;show phone calendar events&quot;, the app reads your device calendar (READ_CALENDAR) only to display events; they are never sent or stored.</p>
 <p>Permissions: microphone (voice calls only, never recorded), camera (to scan the pairing QR code), notifications and full-screen incoming-call display, foreground service / wake lock (to keep calls running with the screen off), and Internet. Photos are read only when you pick them in the Android photo picker. The free app shows banner ads via Google AdMob, which may collect your advertising ID and coarse location; your messages and photos are never shared with advertisers. Do not use the app on a partner&#8217;s device without their consent, and do not rely on it for emergencies.</p>
 <p><strong>Account &amp; data deletion:</strong> in the app, go to More &gt; Settings &gt; Delete account (account data is deleted immediately and the pair is dissolved; shared data and photos are deleted 30 days later). If you can no longer open the app, email nanairolabs@gmail.com with the subject &quot;Twobeat account deletion&quot;; we will delete your data within 30 days after verification. Individual photos, anniversaries and plans can be deleted in the app without deleting your account.</p>
 <p>Contact: Nanairo Labs &mdash; <a href="mailto:nanairolabs@gmail.com">nanairolabs@gmail.com</a></p>
